@@ -168,3 +168,16 @@ h3{font-size:var(--text-lg);font-weight:700;line-height:1.25;margin-bottom:var(-
   .brand-word{font-size:1.2rem}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* visitor counter */
+.footer-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;align-items:center;grid-column:1/-1}
+#visitCount,.visits{font-variant-numeric:tabular-nums;color:rgba(244,239,230,.7)}
+#visitCount[hidden]{display:none}
+
+/* ZES Labs launch promo bar + text link (Dec 8, 2026) */
+.promo-bar{background:var(--forest-2);color:var(--bone);text-align:center;font-size:var(--text-xs);line-height:1.4;padding:.55rem 1rem}
+.promo-bar p{margin:0}
+.promo-bar strong{color:var(--zest);font-weight:700}
+.promo-bar a{color:var(--bone);text-decoration:underline;margin-left:.35rem}
+.text-link{align-self:center;font-weight:700;color:var(--forest);text-decoration:underline;text-underline-offset:3px}
+.hero-cta{flex-wrap:wrap}
