@@ -1,4 +1,5 @@
 (() => {
+  if (location.protocol === 'http:' && /(^|\.)zeslabs\.com$/.test(location.hostname)) { location.replace('https:' + location.href.substring(5)); return; }
   const btn = document.querySelector('.menu-btn');
   const nav = document.getElementById('mobile-nav');
   if (btn && nav) {
