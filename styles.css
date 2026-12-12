@@ -184,3 +184,98 @@ h3{font-size:var(--text-lg);font-weight:700;line-height:1.25;margin-bottom:var(-
 .brand-logo{height:50px;width:auto;display:block;mix-blend-mode:multiply}
 .brand-footer .brand-logo{mix-blend-mode:normal;background:#fff;border-radius:10px;padding:6px 10px;height:48px}
 @media (max-width:640px){.brand-logo{height:38px}}
+
+
+/* ===== ZES Labs bold blue / red / white refresh (Dec 11, 2026) - colors + hero doctor photo only ===== */
+:root{
+  --royal:#1440C8;--royal-deep:#0B3BB5;--royal-dark:#082C8C;--red:#E31B23;--red-deep:#C4121A;
+  --bone:#F1F5FD;--ink:#0B1F4D;--ink-2:#3E4C6E;--line:#D9E2F5;
+  --forest:#1440C8;--forest-2:#0B3BB5;--zest:#E31B23;
+}
+body{color:var(--ink);background:#fff}
+
+/* headings: heavy royal blue */
+h1,h2,h3{color:var(--royal)}
+h1,h2{font-weight:800}
+.hero h1{color:var(--royal);letter-spacing:-.03em}
+.hero h1 em{color:var(--royal-deep)}
+.hero h1::after{content:"";display:block;width:min(240px,58%);height:9px;margin-top:.7rem;border-radius:999px;background:linear-gradient(90deg,var(--red) 0%,#FF4A50 100%);transform:rotate(-1.2deg);transform-origin:left center;box-shadow:0 4px 10px rgba(227,27,35,.25)}
+.eyebrow{color:var(--royal)}
+.legal h1,.legal h2{color:var(--royal)}
+
+/* buttons */
+.btn{background:linear-gradient(180deg,#F0272F 0%,var(--red) 55%,var(--red-deep) 100%);border-color:var(--red);color:#fff;border-radius:999px;box-shadow:0 10px 22px -8px rgba(227,27,35,.55),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn:hover{background:linear-gradient(180deg,var(--red) 0%,var(--red-deep) 100%);border-color:var(--red-deep);transform:translateY(-2px);box-shadow:0 14px 26px -8px rgba(227,27,35,.6)}
+.btn-light{background:linear-gradient(180deg,#F0272F,var(--red-deep));border-color:var(--red)}
+.btn-ghost{background:#fff;color:var(--royal);border-color:var(--royal)}
+.btn-ghost:hover{background:var(--royal);color:#fff}
+.header-inner > .btn-sm,.mobile-nav a.btn{background:linear-gradient(180deg,#F0272F,var(--red-deep))}
+.text-link{display:inline-flex;align-items:center;padding:.85rem 1.35rem;border:2px solid var(--royal);border-radius:999px;color:var(--royal);background:#fff;text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.text-link:hover{background:var(--royal);color:#fff;transform:translateY(-1px)}
+
+/* header + nav */
+.site-header{background:rgba(255,255,255,.92);border-bottom:1px solid #E3EAF8;box-shadow:0 6px 20px -14px rgba(11,59,181,.45)}
+.nav a{color:var(--royal-deep);font-weight:700}
+.nav a:hover{color:var(--red)}
+.mobile-nav a{color:var(--royal-deep);font-weight:700}
+.brand-logo{filter:drop-shadow(0 3px 6px rgba(20,64,200,.18))}
+
+/* promo bar */
+.promo-bar{background:linear-gradient(90deg,var(--red-deep),var(--red) 50%,var(--red-deep));box-shadow:inset 0 -1px 0 rgba(0,0,0,.08)}
+
+/* hero */
+.hero{background:radial-gradient(120% 90% at 85% 20%,#EAF1FF 0%,#F7FAFF 45%,#FFFFFF 80%)}
+@media (min-width:981px){.hero-grid{grid-template-columns:1.05fr 1fr}}
+.hero-media{border-radius:32px;aspect-ratio:4/5;background:linear-gradient(160deg,#EAF1FF,#fff);box-shadow:0 30px 60px -24px rgba(11,59,181,.45),0 0 0 6px #fff,0 0 0 7px #DCE6FA}
+.hero-media img{object-position:50% 18%}
+.hero-media::before{content:"";position:absolute;inset:auto -40px -40px auto;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(227,27,35,.18),rgba(227,27,35,0) 70%);pointer-events:none;z-index:1}
+.badge{background:rgba(255,255,255,.96);border-left:4px solid var(--red);box-shadow:0 12px 28px -10px rgba(11,59,181,.4);z-index:2}
+.badge strong{color:var(--royal)}
+.trust li::before{background:var(--red);box-shadow:0 0 0 2px var(--royal)}
+
+/* sections + cards */
+.cards .card:not(.card-feature){background:#fff;border:1px solid #E1E9F8;box-shadow:0 16px 36px -22px rgba(11,59,181,.4);border-radius:22px}
+.card li::before{color:var(--red)}
+.card-feature{background:linear-gradient(150deg,#1B4BD6 0%,var(--royal) 45%,var(--royal-deep) 100%);border-color:transparent;color:#fff;box-shadow:0 24px 44px -20px rgba(11,59,181,.65)}
+.card-feature h3{color:#fff}
+.card-feature p{color:rgba(255,255,255,.88)}
+.card-feature ul{border-color:rgba(255,255,255,.25)}
+.card-feature li::before{color:#FFB3B6}
+.tag{background:var(--red);box-shadow:0 6px 14px -6px rgba(227,27,35,.6)}
+
+.band::after{background:linear-gradient(90deg,rgba(8,44,140,.9),rgba(11,59,181,.55) 55%,rgba(20,64,200,.15) 100%)}
+.band-copy p{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.25)}
+
+.split-media{box-shadow:0 26px 50px -26px rgba(11,59,181,.45),0 0 0 6px #fff,0 0 0 7px #DCE6FA}
+.steps span{display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;border-radius:50%;background:linear-gradient(160deg,#EAF1FF,#DCE6FA);color:var(--royal);font-size:1rem}
+.steps li{grid-template-columns:3.2rem 1fr}
+
+.section-dark{background:linear-gradient(160deg,#0B3BB5 0%,#1440C8 50%,#082C8C 100%);color:#fff}
+.section-dark h2,.section-dark h3{color:#fff}
+.section-dark .eyebrow{color:#FFC2C4}
+.pcard{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22);border-radius:22px;box-shadow:0 18px 36px -24px rgba(0,0,0,.5);backdrop-filter:blur(2px)}
+.pcard h3{color:#fff}
+
+.faq summary{color:var(--ink)}
+.faq summary:hover{color:var(--royal)}
+.faq summary::after{color:var(--red)}
+
+.waitlist{background:linear-gradient(180deg,#F4F7FE 0%,#E9F0FD 100%)}
+.wl-form{background:#fff;border:1px solid #E1E9F8;border-radius:26px;padding:clamp(1.25rem,3vw,2.25rem);box-shadow:0 26px 50px -26px rgba(11,59,181,.4)}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--royal);outline:none;box-shadow:0 0 0 4px rgba(20,64,200,.15)}
+.wl-form .form-status{color:var(--royal)}
+
+/* footer */
+.site-footer{background:linear-gradient(160deg,#1440C8 0%,#0B3BB5 55%,#082C8C 100%);color:#fff;border-top:5px solid var(--red)}
+.site-footer nav a{font-weight:600}
+.site-footer nav a:hover{color:#FFC2C4}
+.brand-footer .brand-logo{box-shadow:0 8px 18px -10px rgba(0,0,0,.45)}
+
+@media (max-width:980px){
+  .hero-media{aspect-ratio:4/5;max-width:520px;width:100%;margin-inline:auto}
+  .hero h1::after{height:7px}
+}
+@media (max-width:600px){
+  .hero-cta .btn,.hero-cta .text-link{flex:1 1 auto}
+  .hero-media{border-radius:24px}
+}
