@@ -287,3 +287,8 @@ svg.brand-flat{display:block;height:32px;width:auto;overflow:visible}
 @media (max-width:640px){svg.brand-flat{height:24px}.brand-footer svg.brand-flat{height:24px}}
 /* polish: partners page h1 was royal blue on the royal-blue band (low contrast) */
 .section-dark h1{color:#fff}
+
+/* ===== Homepage footer wordmark: white letters + red cross, no white badge, Dec 12, 2026 ===== */
+/* keep the old badge padding (transparent now) so the letters keep their previous size and position */
+.brand-footer .brand-logo.brand-flat-rev{background:transparent;border-radius:0;padding:6px 10px;box-shadow:none;height:30px;box-sizing:border-box}
+@media (max-width:640px){.brand-footer .brand-logo.brand-flat-rev{height:24px}}
