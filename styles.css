@@ -279,3 +279,11 @@ h1,h2{font-weight:800}
   .hero-cta .btn,.hero-cta .text-link{flex:1 1 auto}
   .hero-media{border-radius:24px}
 }
+
+/* ===== Flat ZES LABS wordmark (Archivo Black, #1440C8 + red #E31B23 cross) + logo blend fix, Dec 12, 2026 ===== */
+.brand-logo{mix-blend-mode:normal;filter:none}
+svg.brand-flat{display:block;height:32px;width:auto;overflow:visible}
+.brand-footer svg.brand-flat{height:30px}
+@media (max-width:640px){svg.brand-flat{height:24px}.brand-footer svg.brand-flat{height:24px}}
+/* polish: partners page h1 was royal blue on the royal-blue band (low contrast) */
+.section-dark h1{color:#fff}
